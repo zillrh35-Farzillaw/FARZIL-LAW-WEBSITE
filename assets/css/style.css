@@ -576,19 +576,63 @@ section.dark-bg .practice-card p {
     grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
     gap: 1.5rem;
     margin-top: 3rem;
+    align-items: stretch;
 }
 
 .team-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
     background: var(--bg-white);
     border-radius: var(--radius);
     overflow: hidden;
     box-shadow: 0 4px 24px rgba(13,13,13,0.06);
+    border-top: 5px solid var(--gray-light);
     transition: transform 0.3s, box-shadow 0.3s;
 }
 
 .team-card:hover {
     transform: translateY(-6px);
     box-shadow: 0 18px 40px rgba(13,13,13,0.14);
+}
+
+.team-card--leadership { border-top-color: var(--primary-dark); }
+.team-card--partner { border-top-color: var(--primary-light); }
+.team-card--consultant { border-top-color: var(--text-light); }
+.team-card--associate { border-top-color: var(--gray-light); }
+
+.team-tier-badge {
+    display: inline-block;
+    align-self: center;
+    margin-top: 1.4rem;
+    padding: 0.28rem 0.9rem;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    border-radius: 999px;
+}
+
+.team-card--leadership .team-tier-badge {
+    background: var(--primary-dark);
+    color: var(--bg-white);
+}
+
+.team-card--partner .team-tier-badge {
+    background: var(--primary-light);
+    color: var(--bg-white);
+}
+
+.team-card--consultant .team-tier-badge {
+    background: var(--bg-light);
+    color: var(--text-light);
+    border: 1px solid var(--gray-light);
+}
+
+.team-card--associate .team-tier-badge {
+    background: var(--bg-light);
+    color: var(--text-dark);
+    border: 1px solid var(--gray-light);
 }
 
 .team-image {
@@ -615,6 +659,13 @@ section.dark-bg .practice-card p {
 .team-info {
     padding: 2rem;
     text-align: center;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.team-tier-badge + .team-info {
+    padding-top: 1rem;
 }
 
 .team-image-link {
@@ -676,6 +727,34 @@ section.dark-bg .practice-card p {
     -webkit-line-clamp: 2;
     line-clamp: 2;
     overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.credential-tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.4rem;
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--gray-light);
+}
+
+.credential-tag {
+    background: var(--bg-light);
+    color: var(--text-light);
+    font-size: 0.74rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    padding: 0.32rem 0.7rem;
+    border-radius: 999px;
+    border: 1px solid var(--gray-light);
+    max-width: 100%;
+    overflow-wrap: break-word;
+}
+
+.team-actions {
+    margin-top: auto;
 }
 
 .team-info .credentials {
