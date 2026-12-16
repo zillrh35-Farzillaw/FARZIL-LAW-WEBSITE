@@ -2946,3 +2946,9 @@ section.dark-bg .cap-list-grid li::before {
     color: var(--text-light);
     font-style: italic;
 }
+
+.issue-download-btn {
+    padding: 0.7rem 1.6rem;
+    font-size: 0.92rem;
+    flex-shrink: 0;
+}
