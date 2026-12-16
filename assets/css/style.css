@@ -2952,3 +2952,22 @@ section.dark-bg .cap-list-grid li::before {
     font-size: 0.92rem;
     flex-shrink: 0;
 }
+
+.issue-card-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.5rem;
+    flex-shrink: 0;
+}
+
+.issue-download-link {
+    color: var(--text-light);
+    font-size: 0.85rem;
+    text-decoration: none;
+}
+
+.issue-download-link:hover {
+    text-decoration: underline;
+    color: var(--primary-dark);
+}
