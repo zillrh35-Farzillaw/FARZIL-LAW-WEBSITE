@@ -2,201 +2,241 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
         <loc>https://farzillaw.com/</loc>
+        <lastmod>2026-12-25</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/about/</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/practices/</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/team/</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/dispute-resolution/</loc>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/panel-of-mediators/</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/testimonials/</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/gallery/</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/insights/</loc>
+        <lastmod>2026-12-24</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/community/</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/news/</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/youth-is-not-only-the-future/</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/understanding-intellectual-property-and-trademark/</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/nestle-v-cadbury-shape-trademark/</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/write-for-us/</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.4</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/relaxation-in-taxation-during-the-pandemic/</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/pakistan-legislative-mechanisms-against-covid-19/</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/banks-serving-as-whistle-blowers/</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/medical-negligence-claims-pakistan/</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/therapeutic-jurisprudence-pakistan/</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/ecommerce-under-the-lens-of-law/</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/international-arbitration-global-commercial-order/</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/digital-mediator-ai-adr-policy/</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/contract-drafting-dispute-prevention/</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/beyond-cybercrime-personal-data-protection/</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/limits-of-adr-environmental-justice/</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/ai-generated-harm-legal-responsibility/</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/trademark-protection-in-pakistan/</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/copyright-protection-in-pakistan/</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/copyright-generative-ai-pakistan/</loc>
+        <lastmod>2026-12-24</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/careers/</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.5</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/contact/</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/farrukh-mushtaq/</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/samra-tahir/</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/muhammad-yousaf-raza/</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/faraz-gujjar/</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/gulzar-altaf/</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/haris-bhatti/</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/ashir-khan-sadozai/</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
     <url>
         <loc>https://farzillaw.com/zill-e-rukh-mushtaq/</loc>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
