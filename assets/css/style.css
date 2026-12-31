@@ -2157,6 +2157,16 @@ section.dark-bg .testimonial-author .written-badge {
     color: var(--text-light);
 }
 
+.director-card p a {
+    color: #0d0d0d;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+.director-card p a:hover {
+    color: var(--text-light);
+}
+
 .director-card .director-title {
     color: var(--primary-dark);
     font-weight: 600;
